@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preview — মাত্রা</title>
+<link rel="icon" href="assets/gov-seal.svg" type="image/svg+xml">
+<link rel="stylesheet" href="matra.css">
+<style>
+  .idx { padding-block: 30px 48px; }
+  .idx h2 {
+    font-size: 27px; font-weight: 700;
+    border-top: var(--r-urdhva) solid var(--ink); padding-top: 16px;
+  }
+  .idx > p { max-width: 70ch; margin-top: 10px; color: var(--ink-2); }
+  .idx ul { margin-top: 24px; border-top: var(--r-matra) solid var(--ink); }
+  .idx li { border-bottom: var(--r-nabhi) solid var(--paper-3); }
+  .idx li a {
+    display: flex; flex-wrap: wrap; align-items: baseline;
+    justify-content: space-between; gap: 8px 24px;
+    padding: 15px 0; min-height: 48px;
+  }
+  .idx li a:hover { background: var(--paper-2); }
+  .idx .nm { font-size: 20px; font-weight: 650; }
+  .idx .nt { font-size: 16px; color: var(--ink-2); }
+  .idx .tip { margin-top: 26px; font-size: 16px; color: var(--ink-2); max-width: 70ch; }
+  .idx code { font-family: var(--face-meta); background: var(--paper-2); padding: 1px 6px; }
+</style>
+</head>
+<body>
+
+<header>
+<div class="state">
+  <div class="m">
+    <span class="state-name">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span>
+    <div class="state-acts">
+      <a class="sact sact--emg" href="tel:999">জরুরি <b>৯৯৯</b></a>
+    </div>
+  </div>
+</div>
+<div class="mast">
+  <div class="m">
+    <h1 class="mast-title">
+      মাত্রা
+      <span class="en" lang="en">Design Preview — National Register of Public Services</span>
+    </h1>
+    <p class="colophon">
+      ঝুলন্ত রেখার পদ্ধতি<br>
+      axe-core ত্রুটি <b>০</b> · সব লক্ষ্য ≥ <b>৪৪</b>px<br>
+      হালনাগাদ ১৪.১২.২০২৬
+    </p>
+  </div>
+</div>
+</header>
+
+<main id="main">
+  <div class="m idx">
+    <h2>এই নথিগুলো</h2>
+    <p lang="en">
+      The whole interface hangs from horizontal rules, because Bengali letters hang from the
+      মাত্রা rather than standing on a baseline. The tile field the brief asks for is bounded
+      by rules and ground — no shadows, no corner radii, no gradients, no icons, no hero image,
+      no scroll-reveal. Nothing floats above the page.
+    </p>
+    <ul>
+      <li><a href="pages/home.html"><span class="nm">জাতীয় সেবা নিবন্ধন <span class="nt" lang="en">— home</span></span><span class="nt">artboards 1 &amp; 2 · the register, the life-course, the plate</span></a></li>
+      <li><a href="pages/inner.html"><span class="nm">সম্পূর্ণ নিবন্ধন <span class="nt" lang="en">— inner</span></span><span class="nt">artboards 3 &amp; 4 · all ২৭৪ rows, filtered</span></a></li>
+      <li><a href="pages/styleguide.html"><span class="nm">নকশা পদ্ধতি <span class="nt" lang="en">— style guide</span></span><span class="nt">rule weights, ink, type, the eight rules</span></a></li>
+    </ul>
+    <p class="tip" lang="en">
+      The mobile artboards are these same pages at a narrow viewport — open the DevTools device
+      toolbar (<code>Ctrl+Shift+M</code>) at 390 × 844. Static PNG and PDF renders are in
+      <code>export/</code>.
+    </p>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="m">
+    <p class="foot-end">
+      <span>গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span>
+      <span>মাত্রা — ঝুলন্ত রেখার পদ্ধতি</span>
+      <span>হালনাগাদ ১৪.১২.২০২৬</span>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

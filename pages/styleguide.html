@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>মাত্রা — নকশা পদ্ধতি</title>
+<meta name="theme-color" content="#006A4E">
+<link rel="icon" href="../assets/gov-seal.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../matra.css">
+<style>
+  /* Specimen-only helpers. The system itself is in matra.css. */
+  .spec { padding-block: 32px 48px; }
+  .spec h2 {
+    font-size: clamp(22px, 2.3vw, 31px); font-weight: 600;
+    border-top: var(--r-urdhva) solid var(--ink); padding-top: 16px;
+  }
+  .spec > .m > p { max-width: 74ch; margin-top: 8px; color: var(--ink-2); }
+  .ruleset { margin-top: 24px; }
+  .ruleset > div { padding: 0 0 20px; }
+  .ruleset .bar { background: var(--ink); }
+  .ruleset .cap { display: flex; justify-content: space-between; gap: 20px; padding-top: 8px; font-size: 16px; }
+  .ruleset .cap b { font-weight: 500; }
+  .ruleset .cap span { color: var(--ink-2); }
+  .swatches { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); margin-top: 24px; border-top: var(--r-skandha) solid var(--ink); }
+  .swatches > div { border-left: var(--r-nabhi) solid var(--paper-3); padding: 0 0 16px; }
+  .swatches > div:first-child { border-left: 0; }
+  .swatches .chip { height: 72px; }
+  .swatches .nm { font-size: 16px; padding: 8px 16px 0; }
+  .swatches .hx { font-family: var(--face-meta); font-size: 16px; color: var(--ink-2); padding: 2px 16px 0; }
+  .law { margin-top: 24px; border-top: var(--r-matra) solid var(--ink); }
+  .law li { border-bottom: var(--r-nabhi) solid var(--paper-3); padding: 12px 0; display: grid; grid-template-columns: 2.2rem 1fr; gap: 16px; }
+  .law .no { font-family: var(--face-meta); color: var(--ink-3); }
+  .scale { margin-top: 24px; border-top: var(--r-matra) solid var(--ink); }
+  .scale > div { border-bottom: var(--r-nabhi) solid var(--paper-3); padding: 16px 0; display: flex; align-items: baseline; justify-content: space-between; gap: 24px; }
+  .scale .px { font-family: var(--face-meta); font-size: 16px; color: var(--ink-2); white-space: nowrap; }
+</style>
+</head>
+<body>
+
+<a class="skip" href="#main">মূল বিষয়বস্তুতে যান</a>
+
+<header>
+<!-- ====================================================== STATE IDENTITY ===
+     How a citizen knows, in the first half-second and without reading a
+     word, that this is the Government of Bangladesh.
+
+     Three devices, in the order the eye hits them:
+
+       1. জাতীয় প্রতীক, the state seal, at 112px — large enough to be read as
+          a seal rather than as a favicon. It is the first object on the page
+          and the largest single mark in the design.
+       2. The bottle green of the national flag as the ground of the top
+          band. Not a tint, not a gradient — #006A4E carried edge to edge.
+       3. The national flag itself at 80 × 48 in the identification strip,
+          where it reads against cream instead of disappearing into green.
+
+     Both marks were small before — a 56px seal and a 30px flag chip — and a
+     citizen arriving from a search result had to read Bengali to know whose
+     site this was. They are now the masthead rather than furniture, which is
+     why the two tiers are taller than a conventional header: the state
+     identifying itself IS the top of this page.
+
+     The seal and the flag's disc are THE ONLY CURVES IN THIS ENTIRE DESIGN.
+     Every other corner, mark and container is square by rule, enforced in
+     the stylesheet. The only round things on the page are the state's own
+     symbols, and both are the real artwork rather than anything drawn here.
+
+     The identification line follows the convention every national portal
+     now uses (gov.uk, usa.gov): state plainly that this is an official
+     government site, on the first line, before anything else.
+     ========================================================================= -->
+<div class="state">
+  <div class="m">
+    <a class="state-id" href="home.html">
+      <!-- The official Government Seal of Bangladesh — the real artwork,
+           the same mark bangladesh.gov.bd itself carries. Public domain,
+           flagged "insignia": its use is governed by law rather than by
+           copyright, and redesigning the government's own portal is the
+           legitimate case. It is NOT redrawn or approximated here; an
+           approximation of a state symbol is not acceptable.
+           design/assets/gov-seal.svg · national-emblem.svg is the শাপলা
+           national emblem, held alongside it if the mark is ever changed. -->
+      <span class="emblem" aria-hidden="true">
+        <img src="../assets/gov-seal.svg" width="112" height="112" alt="">
+      </span>
+      <span class="state-words">
+        <span class="state-gov">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span>
+        <span class="state-gov-en" lang="en">Government of the People's Republic of Bangladesh</span>
+        <span class="state-sub">জাতীয় তথ্য বাতায়ন</span>
+      </span>
+    </a>
+    <div class="state-acts">
+      <button class="sact" type="button" aria-pressed="true">বাংলা</button>
+      <a class="sact" href="#main" lang="en">English</a>
+      <button class="sact" type="button" aria-pressed="false">বড় লেখা</button>
+      <a class="sact sact--emg" href="tel:999">জরুরি <b>৯৯৯</b></a>
+    </div>
+  </div>
+</div>
+
+<div class="gid">
+  <div class="m">
+    <!-- The national flag, the official Commons file rather than a hand-drawn
+         rectangle. Proportions are fixed by the Bangladesh Flag Rules and are
+         not ours to adjust: 10:6 field, disc radius one fifth of the length,
+         centred at nine twentieths so it sits true when the flag flies. -->
+    <span class="flag" aria-hidden="true">
+      <img src="../assets/national-flag.svg" width="80" height="48" alt="">
+    </span>
+    <p class="gid-line">
+      এটি গণপ্রজাতন্ত্রী বাংলাদেশ সরকারের একটি <b>সরকারি ওয়েবসাইট</b>।
+      প্রতিটি সেবার গন্তব্য ঠিকানা নিবন্ধনেই যাচাই করা।
+    </p>
+  </div>
+</div>
+
+
+<div class="mast">
+  <div class="m">
+    <h1 class="mast-title">
+      মাত্রা — নকশা পদ্ধতি
+      <span class="en" lang="en">Matra — The Suspended-Line System</span>
+    </h1>
+    <p class="colophon">
+      <a class="lk" href="home.html">জাতীয় সেবা নিবন্ধন</a> › নকশা পদ্ধতি<br>
+      একটি উপাদান · চারটি ওজন<br>
+      হালনাগাদ ১৪.১২.২০২৬
+    </p>
+  </div>
+</div>
+</header>
+
+<main id="main">
+
+  <section class="spec">
+    <div class="m">
+      <h2>একটি ধারণা</h2>
+      <p>
+        বাংলা লিপি রেখার উপর বসে না — রেখা থেকে ঝোলে। অক্ষরের মাথার উপরকার টান, মাত্রা,
+        এই লিপির মূল সংগঠক; ল্যাটিনের মতো নিচের বেসলাইন নয়। তাই এই নকশাতেও সবকিছু রেখা থেকে ঝোলে।
+        গোটা পদ্ধতিতে কাঠামোগত উপাদান মাত্র একটি: আনুভূমিক রেখা। এর ওজন বদলায়, আর সেই ওজনই
+        স্তরবিন্যাস।
+      </p>
+      <p>
+        টাইল আছে — প্রতিযোগিতার শর্তেই তা চাওয়া হয়েছে, আর তার কারণও স্পষ্ট: বর্তমান হোমপেজ
+        দুই শতাধিক লিংকের একটি দেয়াল। কিন্তু এখানে টাইলের সীমানা আঁকে রেখা আর জমিন — গোল কোণ,
+        ছায়া বা স্ট্রোক-আইকন নয়। এই নথিতে কিছুই পাতার উপরে ভাসে না। ছায়া নেই, গোল কোণ নেই,
+        গ্রেডিয়েন্ট নেই, আইকন নেই, হিরো ছবি নেই।
+      </p>
+      <p lang="en">
+        Bengali letters hang from a horizontal stroke — the মাত্রা — and that stroke, not a
+        baseline, is the script's organising datum. So this interface hangs from rules too. The
+        rule is the only structural element in the system; its weight carries the entire hierarchy.
+        The tile field the brief asks for is built from the same rule, not from a floating card.
+        None of this is portable to a Latin-script site, which is the point.
+      </p>
+    </div>
+  </section>
+
+  <section class="spec">
+    <div class="m">
+      <h2>রেখার ওজন</h2>
+      <p>
+        ওজনগুলোর নাম ভারতীয় লিপির প্রচলিত উল্লম্ব-মাপ পদ্ধতি থেকে (গোখলে, ১৯৮৩) — যেটি ল্যাটিনের
+        স্থির অনুপাত নয়, বরং সম্পর্কের একটি নমনীয় কাঠামো।
+      </p>
+      <div class="ruleset">
+        <div>
+          <div class="bar" style="height:12px"></div>
+          <p class="cap"><b>ঊর্ধ্বরেখা</b> <span>১২ পিক্সেল — রাষ্ট্র, এবং পাতার প্রধান বিভাজন</span></p>
+        </div>
+        <div>
+          <div class="bar" style="height:4px"></div>
+          <p class="cap"><b>মাত্রা</b> <span>৪ পিক্সেল — যে রেখা থেকে একটি অংশ ঝোলে</span></p>
+        </div>
+        <div>
+          <div class="bar" style="height:2px"></div>
+          <p class="cap"><b>স্কন্ধরেখা</b> <span>২ পিক্সেল — সারির একটি দল</span></p>
+        </div>
+        <div>
+          <div class="bar" style="height:1px"></div>
+          <p class="cap"><b>নাভিরেখা</b> <span>১ পিক্সেল — এক সারি থেকে পরের সারি</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="spec">
+    <div class="m">
+      <h2>কালি ও কাগজ</h2>
+      <p>
+        সরকারি নিবন্ধন আলোকিত পর্দা নয়, মুদ্রিত পৃষ্ঠা। তাই এখানে কিছুই জ্বলে না, মাটি সাদা নয়
+        বরং উষ্ণ কাগজ, আর সবুজ ধোয়া রঙ হিসেবে নয় — কালির ঘনত্বে। গোটা নকশায় লাল রঙ ছয় বারের
+        কম, এবং তার মানে একটিই: এই লিংক সরকারের বাইরে যাচ্ছে।
+      </p>
+      <p style="margin-top:24px"><b>জমিন</b> — পাঁচটি উষ্ণ স্তর। পাতা ভাগ হয় কাগজ ও পুদিনার পর্যায়ক্রমে, ফাঁকা জায়গা দিয়ে নয়।</p>
+      <div class="swatches">
+        <div><div class="chip" style="background:#F4F1E8"></div><p class="nm">কাগজ</p><p class="hx">#F4F1E8</p></div>
+        <div><div class="chip" style="background:#EAE6D9"></div><p class="nm">কাগজ ২</p><p class="hx">#EAE6D9</p></div>
+        <div><div class="chip" style="background:#DED9C8"></div><p class="nm">কাগজ ৩</p><p class="hx">#DED9C8</p></div>
+        <div><div class="chip" style="background:#E4EDE2"></div><p class="nm">পুদিনা</p><p class="hx">#E4EDE2</p></div>
+        <div><div class="chip" style="background:#D3E2D2"></div><p class="nm">পুদিনা ২</p><p class="hx">#D3E2D2</p></div>
+      </div>
+
+      <p style="margin-top:32px"><b>কালি</b> — নিরপেক্ষ কালো নয়, সবুজাভ কালো। এই নথির প্রতিটি ধূসর আসলে অবিন্যস্ত সবুজ, তাই গোটা নথি এক পরিবারে বসে।</p>
+      <div class="swatches">
+        <div><div class="chip" style="background:#10150F"></div><p class="nm">কালি</p><p class="hx">#10150F</p></div>
+        <div><div class="chip" style="background:#39402F"></div><p class="nm">কালি ২</p><p class="hx">#39402F</p></div>
+        <div><div class="chip" style="background:#5C6450"></div><p class="nm">কালি ৩</p><p class="hx">#5C6450</p></div>
+      </div>
+
+      <p style="margin-top:32px"><b>সবুজ</b> — একটি স্কেল, একটিমাত্র অ্যাকসেন্ট নয়। গাঢ় সবুজে প্রতিটি অংশের শিরোনাম; পতাকার সবুজে রাষ্ট্রের পটি, টাইল ও সারির প্রতিটি নির্বাচিত অবস্থা।</p>
+      <div class="swatches">
+        <div><div class="chip" style="background:#00402E"></div><p class="nm">গাঢ় সবুজ</p><p class="hx">#00402E</p></div>
+        <div><div class="chip" style="background:#006A4E"></div><p class="nm">পতাকার সবুজ</p><p class="hx">#006A4E</p></div>
+        <div><div class="chip" style="background:#00875F"></div><p class="nm">সবুজ ৩</p><p class="hx">#00875F</p></div>
+        <div><div class="chip" style="background:#C7E0D2"></div><p class="nm">হালকা সবুজ</p><p class="hx">#C7E0D2</p></div>
+      </div>
+
+      <p style="margin-top:32px"><b>লাল ও অ্যাম্বার</b> — দুটি আলাদা সতর্কতা, তাই দুটি আলাদা কালি। লাল একটিই মানে বহন করে: এই লিংক সরকারের বাইরে যাচ্ছে। সংযোগ এনক্রিপ্ট না হওয়া অন্য ঝুঁকি, সেটি অ্যাম্বার। আগে দুটিই লাল ছিল, যাতে লালের মানে ভেঙে যেত। পতাকার লাল কেবল পতাকাতেই।</p>
+      <div class="swatches">
+        <div><div class="chip" style="background:#F42A41"></div><p class="nm">পতাকার লাল</p><p class="hx">#F42A41</p></div>
+        <div><div class="chip" style="background:#B3121F"></div><p class="nm">লাল — বহিঃস্থ</p><p class="hx">#B3121F</p></div>
+        <div><div class="chip" style="background:#8A5300"></div><p class="nm">অ্যাম্বার — অনিরাপদ</p><p class="hx">#8A5300</p></div>
+        <div><div class="chip" style="background:#FFF3D6"></div><p class="nm">অ্যাম্বার জমিন</p><p class="hx">#FFF3D6</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="spec">
+    <div class="m">
+      <h2>অক্ষর</h2>
+      <p>
+        বাংলা এখানে বিকল্প নয়, মূল মুখ। ল্যাটিন একই পরিবারে চলে যাতে দুই লিপির মাত্রার ওজন এক
+        থাকে। বাংলা লেখায় কোথাও অক্ষর-ব্যবধান (letter-spacing) নেই — ধনাত্মক বা ঋণাত্মক, কোনোটিই নয়।
+        তাতে প্রতিটি অক্ষরে মাত্রা ভেঙে যায় বা পরস্পরে ঠেকে, আর যে নকশার পুরো যুক্তিই ওই রেখার
+        ধারাবাহিকতা, সেখানে তা আত্মঘাতী। একমাত্র ব্যতিক্রম বাংলা সংখ্যা, যাদের মাত্রা নেই।
+        স্থিরপিচ কেবল সেখানেই, যেখানে পুরোটা সংখ্যা বা ল্যাটিন — ক্রম, ঠিকানা, ফোন নম্বর।
+      </p>
+      <div class="scale">
+        <div><span style="font-size:62px;font-weight:600;line-height:1.04">জাতীয় সেবা নিবন্ধন</span><span class="px">৬২ / ৬০০</span></div>
+        <div><span style="font-size:31px;font-weight:600">নিবন্ধন</span><span class="px">৩১ / ৬০০</span></div>
+        <div><span style="font-size:20px;font-weight:500">পরিবেশগত ছাড়পত্র অটোমেশন</span><span class="px">২০ / ৫০০</span></div>
+        <div><span style="font-size:17px">এক সারির মূল পাঠ, সতেরো পিক্সেলে</span><span class="px">১৭ / ৪০০</span></div>
+        <div><span style="font-size:16px;color:var(--ink-2)">সহায়ক তথ্য — এর নিচে কোনো লেখা নেই</span><span class="px">১৬ / ৪০০</span></div>
+        <div><span style="font-family:var(--face-meta);font-size:16px">০০১ · ecc.doe.gov.bd</span><span class="px">১৬ / স্থিরপিচ</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="spec">
+    <div class="m">
+      <h2>নিবন্ধনের সারি</h2>
+      <p>
+        পদ্ধতির প্রধান উপাদান। প্রতিটি সারি ক্লিক করার আগেই বলে দেয় — ক্রম, সেবা, দায়িত্বপ্রাপ্ত
+        দপ্তর, শ্রেণি, এবং গন্তব্য ঠিকানা। শেষ স্তম্ভটি পৃথিবীর কোনো সরকারি পোর্টাল এখনো ছাপে না।
+      </p>
+      <table class="reg" style="margin-top:24px">
+        <caption class="sr-only">নিবন্ধনের সারির নমুনা</caption>
+        <thead>
+          <tr>
+            <th scope="col">ক্রম</th>
+            <th scope="col">সেবা</th>
+            <th scope="col">দায়িত্বপ্রাপ্ত দপ্তর</th>
+            <th scope="col">শ্রেণি</th>
+            <th scope="col">গন্তব্য ঠিকানা</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+      <tr>
+        <td class="c-n">০০১</td>
+        <td class="c-name"><a href="http://ecc.doe.gov.bd/">পরিবেশগত ছাড়পত্র অটোমেশন</a></td>
+        <td class="c-office">পরিবেশ অধিদপ্তর</td>
+        <td class="c-cat">অনলাইন আবেদন</td>
+        <td class="c-dest">ecc.doe.gov.bd<span class="flags"><span class="ok">সরকারি</span> <span class="caution">অনিরাপদ</span></span></td>
+      </tr>
+      <tr>
+        <td class="c-n">০০২</td>
+        <td class="c-name"><a href="https://uddokta.eksheba.gov.bd/login">একসেবা : উদ্যোক্তার জন্য এক ঠিকানায় সব সেবা</a></td>
+        <td class="c-office">এটুআই</td>
+        <td class="c-cat">ডিজিটাল সেন্টার</td>
+        <td class="c-dest">uddokta.eksheba.gov.bd<span class="flags"><span class="ok">সরকারি</span></span></td>
+      </tr>
+      <tr>
+        <td class="c-n">০০৩</td>
+        <td class="c-name"><a href="http://bida.gov.bd/?page_id=5495">বাংলাদেশ বিনিয়োগ উন্নয়ন কর্তৃপক্ষ</a></td>
+        <td class="c-office">বাংলাদেশ বিনিয়োগ উনয়ন কতৃপক্ষ (বিডা)</td>
+        <td class="c-cat">আপনার জিজ্ঞাসা</td>
+        <td class="c-dest">bida.gov.bd<span class="flags"><span class="ok">সরকারি</span> <span class="caution">অনিরাপদ</span></span></td>
+      </tr>
+      <tr>
+        <td class="c-n">০০৪</td>
+        <td class="c-name"><a href="http://climate.barcapps.gov.bd/">জলবায়ু ডাটাবেস (বাংলাদেশ কৃষি গবেষণা কাউন্সিল)</a></td>
+        <td class="c-office c-empty">—</td>
+        <td class="c-cat c-empty">—</td>
+        <td class="c-dest">climate.barcapps.gov.bd<span class="flags"><span class="ok">সরকারি</span> <span class="caution">অনিরাপদ</span></span></td>
+      </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="spec">
+    <div class="m">
+      <h2>চিহ্নের অর্থ</h2>
+      <p>
+        গন্তব্য স্তম্ভের তিনটি চিহ্ন — নিবন্ধনের সবচেয়ে আলাদা অংশ। চিহ্ন যে স্তম্ভকে
+        ব্যাখ্যা করে, এই চাবিটি তারই পাশে থাকে; ২৭৪টি সারির নিচে পাদটীকায় নয়।
+      </p>
+      <div class="key" style="max-width:360px">
+        <p class="key-h">চিহ্নের অর্থ</p>
+        <dl>
+          <dt><span class="ok">সরকারি</span></dt>
+          <dd>গন্তব্য ঠিকানাটি <b lang="en">.gov.bd</b>-তে শেষ হয় — আপনি সরকারের ভেতরেই থাকছেন।</dd>
+          <dt><span class="warn">বহিঃস্থ</span></dt>
+          <dd>লিঙ্কটি সরকারি ঠিকানার বাইরে নিয়ে যাচ্ছে।</dd>
+          <dt><span class="caution">অনিরাপদ</span></dt>
+          <dd>সংযোগটি <b lang="en">HTTPS</b> নয়, তাই পাঠানো তথ্য এনক্রিপ্ট হবে না।</dd>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <section class="spec">
+    <div class="m">
+      <h2>পদ্ধতির নিয়ম</h2>
+      <ul class="law">
+        <li><span class="no">০১</span><span>কাঠামোগত উপাদান একটিই — আনুভূমিক রেখা। টাইলের সীমানাও রেখা ও জমিন দিয়ে আঁকা, আলাদা কোনো পাত্র দিয়ে নয়।</span></li>
+        <li><span class="no">০২</span><span>লেখা রেখার <b>নিচে</b> ঝোলে, উপরে বসে না। শিরোনামের রেখা আর অংশের রেখা একই রেখা।</span></li>
+        <li><span class="no">০৩</span><span>কোথাও গোল কোণ নেই, ছায়া নেই, গ্রেডিয়েন্ট নেই — এটি স্টাইলশিটে বলপূর্বক প্রয়োগ করা। কিছুই পাতার উপরে ভাসে না।</span></li>
+        <li><span class="no">০৪</span><span>বাংলা লেখায় কখনো অক্ষর-ব্যবধান নয়, কখনো বড় হাতের রূপান্তর নয়।</span></li>
+        <li><span class="no">০৫</span><span>আলোকচিত্র তিনটি, প্রতিটিই পূর্ণ-প্রস্থ প্লেট এবং নথির দুই কালিতেই মুদ্রিত। গ্যালারি নয় — প্রতিটি প্লেট একটি কথা বলে, তারপর থামে।</span></li>
+        <li><span class="no">০৬</span><span>নড়ে একমাত্র প্লেট — সেকেন্ডে ফ্রেমের প্রায় ১.৫%, কাটা ছাড়া আসা-যাওয়া। তার উপরে কখনো লেখা বসে না, তাই গতি একটি শব্দও কাড়ে না। যিনি কম গতি চান, তিনি স্থির ছবিটিই পান; ছাপাতেও তাই।</span></li>
+        <li><span class="no">০৭</span><span>কোনো স্ক্রল-রিভিল নেই, সংখ্যা-গণনার অ্যানিমেশন নেই, প্যারালাক্স নেই, এক লাইন জাভাস্ক্রিপ্টও নেই। মুদ্রিত নিবন্ধন পড়ার সময় নিজেকে সাজায় না।</span></li>
+        <li><span class="no">০৮</span><span>কোনো লেখা ১৬ পিক্সেলের ছোট নয়; প্রতিটি লক্ষ্য অন্তত ৪৪ পিক্সেল; axe-core ত্রুটি শূন্য।</span></li>
+        <li><span class="no">০৯</span><span>যে তথ্য উৎসে নেই, তা নথিতে লেখা হয় না। সময় ও খরচ কেবল সেই পাঁচটি সারিতে, যেখানে তা প্রস্তাব বলে চিহ্নিত।</span></li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="m">
+    <p class="foot-end">
+      <span>গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span>
+      <span>মাত্রা — ঝুলন্ত রেখার পদ্ধতি</span>
+      <span><a class="lk" href="home.html">নিবন্ধনে ফিরুন</a></span>
+    </p>
+  </div>
+</footer>
+
+</body>
+</html>

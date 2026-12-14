@@ -1,0 +1,694 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>জাতীয় সেবা নিবন্ধন — গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</title>
+<meta name="description" content="বাংলাদেশ সরকারের ২৭৪টি সেবার পূর্ণ নিবন্ধন। প্রতিটি সেবার পাশে দায়িত্বপ্রাপ্ত দপ্তর, শ্রেণি, আর ক্লিক করার আগেই কোন ঠিকানায় যাবেন।">
+<meta name="theme-color" content="#006A4E">
+<link rel="icon" href="../assets/gov-seal.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../matra.css">
+</head>
+<body>
+
+<a class="skip" href="#register">নিবন্ধনে যান</a>
+
+<!-- ঊর্ধ্বরেখা — the top line.
+     The heaviest rule in the document, carrying the name of the republic.
+     Everything on the page hangs beneath it. That is not a metaphor laid over
+     the layout; it is the layout. -->
+<header>
+<!-- ====================================================== STATE IDENTITY ===
+     How a citizen knows, in the first half-second and without reading a
+     word, that this is the Government of Bangladesh.
+
+     Three devices, in the order the eye hits them:
+
+       1. জাতীয় প্রতীক, the state seal, at 112px — large enough to be read as
+          a seal rather than as a favicon. It is the first object on the page
+          and the largest single mark in the design.
+       2. The bottle green of the national flag as the ground of the top
+          band. Not a tint, not a gradient — #006A4E carried edge to edge.
+       3. The national flag itself at 80 × 48 in the identification strip,
+          where it reads against cream instead of disappearing into green.
+
+     Both marks were small before — a 56px seal and a 30px flag chip — and a
+     citizen arriving from a search result had to read Bengali to know whose
+     site this was. They are now the masthead rather than furniture, which is
+     why the two tiers are taller than a conventional header: the state
+     identifying itself IS the top of this page.
+
+     The seal and the flag's disc are THE ONLY CURVES IN THIS ENTIRE DESIGN.
+     Every other corner, mark and container is square by rule, enforced in
+     the stylesheet. The only round things on the page are the state's own
+     symbols, and both are the real artwork rather than anything drawn here.
+
+     The identification line follows the convention every national portal
+     now uses (gov.uk, usa.gov): state plainly that this is an official
+     government site, on the first line, before anything else.
+     ========================================================================= -->
+<div class="state">
+  <div class="m">
+    <a class="state-id" href="home.html">
+      <!-- The official Government Seal of Bangladesh — the real artwork,
+           the same mark bangladesh.gov.bd itself carries. Public domain,
+           flagged "insignia": its use is governed by law rather than by
+           copyright, and redesigning the government's own portal is the
+           legitimate case. It is NOT redrawn or approximated here; an
+           approximation of a state symbol is not acceptable.
+           design/assets/gov-seal.svg · national-emblem.svg is the শাপলা
+           national emblem, held alongside it if the mark is ever changed. -->
+      <span class="emblem" aria-hidden="true">
+        <img src="../assets/gov-seal.svg" width="112" height="112" alt="">
+      </span>
+      <span class="state-words">
+        <span class="state-gov">গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span>
+        <span class="state-gov-en" lang="en">Government of the People's Republic of Bangladesh</span>
+        <span class="state-sub">জাতীয় তথ্য বাতায়ন</span>
+      </span>
+    </a>
+    <div class="state-acts">
+      <button class="sact" type="button" aria-pressed="true">বাংলা</button>
+      <a class="sact" href="#main" lang="en">English</a>
+      <button class="sact" type="button" aria-pressed="false">বড় লেখা</button>
+      <a class="sact sact--emg" href="tel:999">জরুরি <b>৯৯৯</b></a>
+    </div>
+  </div>
+</div>
+
+<div class="gid">
+  <div class="m">
+    <!-- The national flag, the official Commons file rather than a hand-drawn
+         rectangle. Proportions are fixed by the Bangladesh Flag Rules and are
+         not ours to adjust: 10:6 field, disc radius one fifth of the length,
+         centred at nine twentieths so it sits true when the flag flies. -->
+    <span class="flag" aria-hidden="true">
+      <img src="../assets/national-flag.svg" width="80" height="48" alt="">
+    </span>
+    <p class="gid-line">
+      এটি গণপ্রজাতন্ত্রী বাংলাদেশ সরকারের একটি <b>সরকারি ওয়েবসাইট</b>।
+      প্রতিটি সেবার গন্তব্য ঠিকানা নিবন্ধনেই যাচাই করা।
+    </p>
+  </div>
+</div>
+
+
+<!-- The masthead is a document head, not a brand lockup: the title, and
+     beside it the register's own colophon — how many rows, filed under how
+     many headings, as of when. A citizen can see the thing is current without
+     being told it is "modern". -->
+<div class="mast">
+  <div class="m">
+    <h1 class="mast-title">
+      জাতীয় সেবা নিবন্ধন
+      <span class="en" lang="en">National Register of Public Services</span>
+    </h1>
+    <p class="colophon">
+      <b>২৭৪</b>টি সেবা · <b>২৪</b>টি শ্রেণি<br>
+      <b>৬৯</b>টি দপ্তর ও মন্ত্রণালয়<br>
+      হালনাগাদ ১৪.১২.২০২৬
+    </p>
+  </div>
+</div>
+
+</header>
+
+<main id="main">
+
+  <!-- The finder is a ruled blank on a form. It is the heaviest line in the
+       content area because finding one row out of ২৭৪ is the whole job of
+       this page — so it is also the only thing above the register. There is
+       no hero, no photograph, no headline asking the citizen a question they
+       already know the answer to. -->
+  <form class="find" action="inner.html" role="search">
+    <div class="m">
+      <label class="find-lab" for="q">খুঁজুন</label>
+      <input id="q" name="q" type="search" placeholder="সেবার নাম, দপ্তর, বা যে কাজটি করতে চান">
+      <button type="submit">নিবন্ধনে খুঁজুন</button>
+    </div>
+  </form>
+
+  <div class="known">
+    <div class="m">
+      <span class="known-lab">সবচেয়ে বেশি খোঁজা হয়</span>
+      <a href="inner.html">পাসপোর্ট</a>
+      <a href="inner.html">বিদ্যুৎ বিল</a>
+      <a href="inner.html">পরীক্ষার ফলাফল</a>
+      <a href="inner.html">জমির খতিয়ান</a>
+      <a href="inner.html">আয়কর রিটার্ন</a>
+      <a href="inner.html">জন্ম নিবন্ধন</a>
+      <a href="inner.html">ট্রেড লাইসেন্স</a>
+    </div>
+  </div>
+
+  <!-- জীবনের ধাপ.
+       The catalogue files services by document type — "online application",
+       "online registration" — which names the form, not the need. These eight
+       are the points where a citizen actually meets the state, placed in the
+       order they happen in a life, so the row reads left to right as a life
+       rather than as a menu. Counts are summed from the real categories behind
+       each stage. -->
+  <section class="stages" aria-labelledby="stages-h">
+    <div class="m">
+      <div class="stages-head">
+        <h2 id="stages-h">জীবনের ধাপ অনুযায়ী</h2>
+        <p>সরকার সাজানো দপ্তর অনুযায়ী, জীবন নয়। নিচের আটটি ধাপ জীবনের ক্রম অনুসারে — যেখানে যেখানে নাগরিককে সরকারের কাছে যেতে হয়।</p>
+      </div>
+      <div class="stage-row" role="group" aria-labelledby="stages-h">
+        
+      <button class="stage" type="button" aria-pressed="true">
+        <span class="stage-n">০১</span>
+        <span class="stage-name">জন্ম ও পরিচয়</span>
+        <span class="stage-c">২০টি</span>
+      </button>
+      <button class="stage" type="button" aria-pressed="false">
+        <span class="stage-n">০২</span>
+        <span class="stage-name">শিক্ষা</span>
+        <span class="stage-c">৪৭টি</span>
+      </button>
+      <button class="stage" type="button" aria-pressed="false">
+        <span class="stage-n">০৩</span>
+        <span class="stage-name">কাজ ও চাকরি</span>
+        <span class="stage-c">৯টি</span>
+      </button>
+      <button class="stage" type="button" aria-pressed="false">
+        <span class="stage-n">০৪</span>
+        <span class="stage-name">ঘর ও সেবা</span>
+        <span class="stage-c">১৪টি</span>
+      </button>
+      <button class="stage" type="button" aria-pressed="false">
+        <span class="stage-n">০৫</span>
+        <span class="stage-name">স্বাস্থ্য</span>
+        <span class="stage-c">৮টি</span>
+      </button>
+      <button class="stage" type="button" aria-pressed="false">
+        <span class="stage-n">০৬</span>
+        <span class="stage-name">ব্যবসা ও কর</span>
+        <span class="stage-c">৩৪টি</span>
+      </button>
+      <button class="stage" type="button" aria-pressed="false">
+        <span class="stage-n">০৭</span>
+        <span class="stage-name">চলাচল ও বিদেশ</span>
+        <span class="stage-c">২৬টি</span>
+      </button>
+      <button class="stage" type="button" aria-pressed="false">
+        <span class="stage-n">০৮</span>
+        <span class="stage-name">কৃষি ও জীবিকা</span>
+        <span class="stage-c">২২টি</span>
+      </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- শ্রেণি — the tile field.
+       The brief asks for card- and tile-based concepts, and it asks because
+       the live homepage is a wall of ~219 links. Chunking is the point, so
+       these are large targets ordered by how many services each heading
+       actually holds, with the count on the face of the tile — the live site
+       shows eight unlabelled icon tiles, so you cannot tell a heading with
+       ৬২ services from one with ১ until you have opened both.
+
+       Tiles, but not the default card: no radius, no shadow, no stroke icon.
+       The hairline between cells is the grid gap, so the field reads as a
+       ruled table of boxes rather than objects floating over the page. -->
+  <section class="section-tiles" aria-labelledby="cat-h">
+    <div class="m">
+      <div class="reg-head hang hang--urdh">
+        <h2 id="cat-h">শ্রেণি অনুযায়ী</h2>
+        <p class="note">প্রতিটি শ্রেণিতে কতগুলো সেবা আছে, খোলার আগেই</p>
+      </div>
+      <ul class="tilegrid">
+        
+      <li>
+        <a class="tile" href="inner.html">
+          <span class="tile-n">০১</span>
+          <span class="tile-name">অনলাইন আবেদন</span>
+          <span class="tile-c">৬২টি সেবা</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="inner.html">
+          <span class="tile-n">০২</span>
+          <span class="tile-name">অর্থ ও বাণিজ্য</span>
+          <span class="tile-c">২৮টি সেবা</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="inner.html">
+          <span class="tile-n">০৩</span>
+          <span class="tile-name">শিক্ষা-বিষয়ক</span>
+          <span class="tile-c">২০টি সেবা</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="inner.html">
+          <span class="tile-n">০৪</span>
+          <span class="tile-name">তথ্য ভাণ্ডার</span>
+          <span class="tile-c">১৯টি সেবা</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="inner.html">
+          <span class="tile-n">০৫</span>
+          <span class="tile-name">কৃষি</span>
+          <span class="tile-c">১৯টি সেবা</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="inner.html">
+          <span class="tile-n">০৬</span>
+          <span class="tile-name">অনলাইন নিবন্ধন</span>
+          <span class="tile-c">১৮টি সেবা</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="inner.html">
+          <span class="tile-n">০৭</span>
+          <span class="tile-name">ভর্তির আবেদন</span>
+          <span class="tile-c">১৫টি সেবা</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="inner.html">
+          <span class="tile-n">০৮</span>
+          <span class="tile-name">ইউটিলিটি বিল</span>
+          <span class="tile-c">১২টি সেবা</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="inner.html">
+          <span class="tile-n">০৯</span>
+          <span class="tile-name">নিয়োগ সংক্রান্ত</span>
+          <span class="tile-c">৯টি সেবা</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="inner.html">
+          <span class="tile-n">১০</span>
+          <span class="tile-name">আপনার জিজ্ঞাসা</span>
+          <span class="tile-c">৮টি সেবা</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile" href="inner.html">
+          <span class="tile-n">১১</span>
+          <span class="tile-name">স্বাস্থ্য বিষয়ক</span>
+          <span class="tile-c">৮টি সেবা</span>
+        </a>
+      </li>
+      <li>
+        <a class="tile tile--all" href="inner.html">
+          <span class="tile-n">—</span>
+          <span class="tile-name">সব ২৪টি শ্রেণি</span>
+          <span class="tile-c">আরও ১৩টি শ্রেণি</span>
+        </a>
+      </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- A breather between the tile field and the ২৭৪-row register: image and
+       caption, no body text. Placed immediately before the register rather
+       than anywhere decorative, because it is the distance the register
+       exists to close — a bamboo sanko over a hyacinth-choked khal, and two
+       women walking it. Whatever this page claims about service delivery has
+       to be true at the far end of that crossing. -->
+  <section class="plate plate--band" aria-label="চিত্র ০১">
+    <div class="plate-img">
+      <video class="plate-motion" poster="../assets/band-counter.jpg"
+             width="1440" height="332" autoplay muted loop playsinline
+             preload="metadata" tabindex="-1" aria-hidden="true">
+        <source src="../assets/band-counter.webm" type="video/webm">
+        <source src="../assets/band-counter.mp4" type="video/mp4">
+      </video>
+      <img class="plate-still" src="../assets/band-counter.jpg" alt="" width="2688" height="620" loading="lazy">
+    </div>
+    <div class="m">
+      <p class="plate-cap">
+        <span>চিত্র ০১ — বাঁশের সাঁকো পেরিয়ে</span>
+        <span>চিত্রগ্রহণ নিশান আহমেদ · সিসি বাই ৩.০ · দুই কালিতে মুদ্রিত</span>
+      </p>
+    </div>
+  </section>
+
+  <!-- নিবন্ধন — the register.
+       The main object of the page, and the second thing on screen rather than
+       the eighth thing after three photographs. Every row states, before the
+       citizen commits to a click: the serial, the service, the office
+       responsible, the heading it is filed under, and — the column no portal
+       anywhere currently prints — the host the link actually resolves to, and
+       whether that host is still inside the government. -->
+  <section id="register" aria-labelledby="reg-h">
+    <div class="m">
+      <div class="hang hang--urdh reg-head">
+        <h2 id="reg-h">নিবন্ধন</h2>
+        <p class="note">ক্লিক করার আগেই দেখুন কোন ঠিকানায় যাচ্ছেন</p>
+      </div>
+
+      <table class="reg">
+        <caption class="sr-only">জাতীয় সেবা নিবন্ধনের প্রথম ১৪টি সারি</caption>
+        <thead>
+          <tr>
+            <th scope="col">ক্রম</th>
+            <th scope="col">সেবা</th>
+            <th scope="col">দায়িত্বপ্রাপ্ত দপ্তর</th>
+            <th scope="col">শ্রেণি</th>
+            <th scope="col">গন্তব্য ঠিকানা</th>
+          </tr>
+        </thead>
+        <tbody>
+          
+      <tr>
+        <td class="c-n">০০১</td>
+        <td class="c-name"><a href="http://ecc.doe.gov.bd/">পরিবেশগত ছাড়পত্র অটোমেশন</a></td>
+        <td class="c-office">পরিবেশ অধিদপ্তর</td>
+        <td class="c-cat">অনলাইন আবেদন</td>
+        <td class="c-dest">ecc.doe.gov.bd<span class="flags"><span class="ok">সরকারি</span> <span class="caution">অনিরাপদ</span></span></td>
+      </tr>
+      <tr>
+        <td class="c-n">০০২</td>
+        <td class="c-name"><a href="https://uddokta.eksheba.gov.bd/login">একসেবা : উদ্যোক্তার জন্য এক ঠিকানায় সব সেবা</a></td>
+        <td class="c-office">এটুআই</td>
+        <td class="c-cat">ডিজিটাল সেন্টার</td>
+        <td class="c-dest">uddokta.eksheba.gov.bd<span class="flags"><span class="ok">সরকারি</span></span></td>
+      </tr>
+      <tr>
+        <td class="c-n">০০৩</td>
+        <td class="c-name"><a href="http://bida.gov.bd/?page_id=5495">বাংলাদেশ বিনিয়োগ উন্নয়ন কর্তৃপক্ষ</a></td>
+        <td class="c-office">বাংলাদেশ বিনিয়োগ উনয়ন কতৃপক্ষ (বিডা)</td>
+        <td class="c-cat">আপনার জিজ্ঞাসা</td>
+        <td class="c-dest">bida.gov.bd<span class="flags"><span class="ok">সরকারি</span> <span class="caution">অনিরাপদ</span></span></td>
+      </tr>
+      <tr>
+        <td class="c-n">০০৪</td>
+        <td class="c-name"><a href="http://climate.barcapps.gov.bd/">জলবায়ু ডাটাবেস (বাংলাদেশ কৃষি গবেষণা কাউন্সিল)</a></td>
+        <td class="c-office c-empty">—</td>
+        <td class="c-cat c-empty">—</td>
+        <td class="c-dest">climate.barcapps.gov.bd<span class="flags"><span class="ok">সরকারি</span> <span class="caution">অনিরাপদ</span></span></td>
+      </tr>
+      <tr>
+        <td class="c-n">০০৫</td>
+        <td class="c-name"><a href="https://ocsms.desco.org.bd/login">ডেসকো ইন্টারনেট বিল পরিশোধ</a></td>
+        <td class="c-office">ডেসকো</td>
+        <td class="c-cat">ইউটিলিটি বিল</td>
+        <td class="c-dest">ocsms.desco.org.bd<span class="flags"><span class="warn">বহিঃস্থ</span></span></td>
+      </tr>
+      <tr>
+        <td class="c-n">০০৬</td>
+        <td class="c-name"><a href="https://erp.dhakaeducationboard.gov.bd/index.php/tc">ই টি সি (মাধ্যমিক ও উচ্চমাধ্যমিক শিক্ষাবোর্ড, ঢাকা)</a></td>
+        <td class="c-office">শিক্ষা মন্ত্রণালয়</td>
+        <td class="c-cat">অনলাইন আবেদন</td>
+        <td class="c-dest">erp.dhakaeducationboard.gov.bd<span class="flags"><span class="ok">সরকারি</span></span></td>
+      </tr>
+      <tr>
+        <td class="c-n">০০৭</td>
+        <td class="c-name"><a href="https://publiclibrary.gov.bd/pages/files/6922dc00933eb65569e0de20">নিকস কনভার্টার (গণগ্রন্থাগার অধিদপ্তর)</a></td>
+        <td class="c-office">সংস্কৃতি বিষয়ক মন্ত্রণালয়</td>
+        <td class="c-cat">তথ্য ভাণ্ডার</td>
+        <td class="c-dest">publiclibrary.gov.bd<span class="flags"><span class="ok">সরকারি</span></span></td>
+      </tr>
+      <tr>
+        <td class="c-n">০০৮</td>
+        <td class="c-name"><a href="http://119.18.144.230/ebill/home.aspx">অনলাইন পানি বিল (চট্টগ্রাম ওয়াসা)</a></td>
+        <td class="c-office">স্হানীয় সরকার বিভাগ</td>
+        <td class="c-cat">ইউটিলিটি বিল</td>
+        <td class="c-dest">119.18.144.230<span class="flags"><span class="warn">বহিঃস্থ</span> <span class="caution">অনিরাপদ</span></span></td>
+      </tr>
+      <tr>
+        <td class="c-n">০০৯</td>
+        <td class="c-name"><a href="http://badc.teletalk.com.bd/">বিএডিসি'র নিয়োগ আবেদন</a></td>
+        <td class="c-office">কৃষি মন্ত্রণালয়</td>
+        <td class="c-cat">নিয়োগ সংক্রান্ত</td>
+        <td class="c-dest">badc.teletalk.com.bd<span class="flags"><span class="warn">বহিঃস্থ</span> <span class="caution">অনিরাপদ</span></span></td>
+      </tr>
+      <tr>
+        <td class="c-n">০১০</td>
+        <td class="c-name"><a href="https://visa.mofa.gov.sa/VisaServices/SearchVisa">ই-ভিসা লিংক (ধর্ম বিষয়ক মন্ত্রণালয়)</a></td>
+        <td class="c-office">ধর্ম মন্ত্রণালয়</td>
+        <td class="c-cat">পাসপোর্ট, ভিসা ও ইমিগ্রেশন</td>
+        <td class="c-dest">visa.mofa.gov.sa<span class="flags"><span class="warn">বহিঃস্থ</span></span></td>
+      </tr>
+      <tr>
+        <td class="c-n">০১১</td>
+        <td class="c-name"><a href="http://knowledgebank-brri.org/">বাংলাদেশ রাইস নলেজ ব্যাংক</a></td>
+        <td class="c-office">কৃষি মন্ত্রণালয়</td>
+        <td class="c-cat">কৃষি</td>
+        <td class="c-dest">knowledgebank-brri.org<span class="flags"><span class="warn">বহিঃস্থ</span> <span class="caution">অনিরাপদ</span></span></td>
+      </tr>
+      <tr>
+        <td class="c-n">০১২</td>
+        <td class="c-name"><a href="https://ais.gov.bd/pages/static-pages/6922df5e933eb65569e21833">কৃষি কল সেন্টার</a></td>
+        <td class="c-office c-empty">—</td>
+        <td class="c-cat">কৃষি</td>
+        <td class="c-dest">ais.gov.bd<span class="flags"><span class="ok">সরকারি</span></span></td>
+      </tr>
+      <tr>
+        <td class="c-n">০১৩</td>
+        <td class="c-name"><a href="http://bof.teletalk.com.bd/">অনলাইন আবেদন (বাংলাদেশ অর্ডন্যান্স ফ্যাক্টরিজ)</a></td>
+        <td class="c-office">প্রতিরক্ষা মন্ত্রণালয়</td>
+        <td class="c-cat">অনলাইন আবেদন</td>
+        <td class="c-dest">bof.teletalk.com.bd<span class="flags"><span class="warn">বহিঃস্থ</span> <span class="caution">অনিরাপদ</span></span></td>
+      </tr>
+      <tr>
+        <td class="c-n">০১৪</td>
+        <td class="c-name"><a href="https://probashi.gov.bd/pages/static-pages/694032e835ce18e1c05642a5">অনলাইন অভিযোগ (প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রণালয়)</a></td>
+        <td class="c-office">প্রবাসী কল্যাণ ও বৈদেশিক কর্মসংস্থান মন্ত্রনালয়</td>
+        <td class="c-cat">আপনার জিজ্ঞাসা</td>
+        <td class="c-dest">probashi.gov.bd<span class="flags"><span class="ok">সরকারি</span></span></td>
+      </tr>
+        </tbody>
+      </table>
+
+      <p class="reg-more">
+        <span class="count">১৪ / ২৭৪ সারি দেখানো হয়েছে</span>
+        <a href="inner.html">সম্পূর্ণ নিবন্ধন দেখুন <span aria-hidden="true">→</span></a>
+      </p>
+    </div>
+  </section>
+
+  <!-- The second plate, and the page's closing statement. Hard-edged, duotone
+       in the document's own two inks, no scrim, no parallax, no fade-in.
+
+       The plate moves because it is footage — a drone over the river at dusk,
+       boats working it — not a photograph pushed across the frame. The only
+       cut in it is the one that is not there: the clip dissolves into its own
+       first second so the loop never announces itself. It is the ONLY thing
+       in the design that moves, and no type is ever laid over it, so the
+       motion cannot cost anyone a word. Anyone who has asked their system for
+       less motion gets the still, and so does print.
+
+       Both numbers below are measured, not claimed: ৪৮ is the axe-core failing
+       node count on the live homepage, ০ is this page's, audited the same way
+       by design/audit.mjs at both artboard widths. -->
+  <section class="plate" aria-labelledby="acc-h">
+    <div class="plate-img">
+      <video class="plate-motion" poster="../assets/hero-delta.jpg"
+             width="1440" height="420" autoplay muted loop playsinline
+             preload="metadata" tabindex="-1" aria-hidden="true">
+        <source src="../assets/hero-delta.webm" type="video/webm">
+        <source src="../assets/hero-delta.mp4" type="video/mp4">
+      </video>
+      <img class="plate-still" src="../assets/hero-delta.jpg" alt="" width="2688" height="784" loading="lazy">
+    </div>
+    <div class="m">
+      <p class="plate-cap">
+        <span>চিত্র ০২ — সন্ধ্যার নদী, নৌকা ও নদীতীরের শহর</span>
+        <span>চিত্রগ্রহণ নিশান আহমেদ · সিসি বাই ৩.০ · দুই কালিতে মুদ্রিত</span>
+      </p>
+      <div class="plate-body">
+        <h2>সব সেবা অনলাইনে।<em>সবাই অনলাইনে নয়।</em></h2>
+        <p>
+          যে নাগরিক পড়তে পারেন না, যাঁর ইন্টারনেট নেই, যিনি ছোট লেখা দেখেন না — তাঁর জন্যও পথ থাকতে হবে।
+          তাই এই নকশায় কোনো লেখা ১৬ পিক্সেলের ছোট নয়, প্রতিটি বোতাম অন্তত ৪৪ পিক্সেল, কোনো তথ্য শুধু রঙ দিয়ে বোঝানো হয়নি,
+          আর ফোনের নম্বর নথির ভেতরেই — পাদটীকায় নয়।
+        </p>
+        <dl class="ledger">
+          <div class="is-bad">
+            <dd>৪৮</dd>
+            <dt>বর্তমান হোমপেজে প্রবেশগম্যতা ত্রুটি (axe-core)</dt>
+          </div>
+          <div>
+            <dd>০</dd>
+            <dt>একই পরীক্ষায় এই নকশায়</dt>
+          </div>
+          <div>
+            <dd>৩৩৩</dd>
+            <dt>ইন্টারনেট ছাড়া ফোনে সরকারি তথ্য ও সেবা</dt>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <div class="m">
+    <div class="two" style="padding-block: 36px 44px;">
+
+      <!-- The five most-used tasks. These are the only rows in the document
+           carrying a time and a fee, because they are the only ones the
+           design proposes that information for — the source catalogue states
+           neither, and inventing it for ২৭৪ real services would be a lie
+           printed in a government register. -->
+      <section class="rows" aria-labelledby="task-h">
+        <h2 id="task-h">সবচেয়ে বেশি ব্যবহৃত কাজ</h2>
+        <!-- Marked in amber rather than set as quiet grey metadata. This is
+             the single place in the document showing a number the source
+             catalogue does not contain, and a register that invents a figure
+             has to say so where the figure is, not in a footnote. -->
+        <p class="proposal">সময় ও খরচ <b>এই নকশার প্রস্তাব</b> — বর্তমান তালিকায় এ দুটি তথ্য কোথাও নেই।</p>
+        <ul>
+          
+      <li>
+        <a href="http://www.passport.gov.bd/">
+          <span class="lab">অনলাইন এমআরপি আবেদন (বহিরাগমন ও পাসপোর্ট অধিদপ্তর)
+            <span class="meta">স্বরাষ্ট্র মন্ত্রণালয় · লাগবে জাতীয় পরিচয়পত্র ও জন্মসনদ</span>
+          </span>
+          <span class="meta meta--r">১৫ মিনিট<br>ফি প্রযোজ্য</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://ocsms.desco.org.bd/login">
+          <span class="lab">ডেসকো ই বিল
+            <span class="meta">বিদ্যুৎ, জ্বালানি ও খনিজ সম্পদ মন্ত্রণালয় · লাগবে গ্রাহক নম্বর</span>
+          </span>
+          <span class="meta meta--r">৩ মিনিট<br>বিলের অঙ্ক</span>
+        </a>
+      </li>
+      <li>
+        <a href="http://www.educationboardresults.gov.bd">
+          <span class="lab">এসএসসি, দাখিল ও সমমানের পরীক্ষার ফলাফল
+            <span class="meta">শিক্ষা মন্ত্রণালয় · লাগবে রোল ও রেজিস্ট্রেশন নম্বর</span>
+          </span>
+          <span class="meta meta--r">২ মিনিট<br>বিনামূল্যে</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://www.payfixation.gov.bd/">
+          <span class="lab">অনলাইনে বেতন নির্ধারণ
+            <span class="meta">অর্থ বিভাগ, অর্থ মন্ত্রালয় · লাগবে কর্মচারী আইডি</span>
+          </span>
+          <span class="meta meta--r">১০ মিনিট<br>বিনামূল্যে</span>
+        </a>
+      </li>
+      <li>
+        <a href="https://bsp.brta.gov.bd/">
+          <span class="lab">অনলাইন পেমেন্ট (বাংলাদেশ সড়ক পরিবহন কর্তৃপক্ষ)
+            <span class="meta">সড়ক পরিবহন ও মহাসড়ক বিভাগ · লাগবে গাড়ির রেজিস্ট্রেশন নম্বর</span>
+          </span>
+          <span class="meta meta--r">৫ মিনিট<br>ফি প্রযোজ্য</span>
+        </a>
+      </li>
+        </ul>
+      </section>
+
+      <section class="rows" aria-labelledby="off-h">
+        <h2 id="off-h">ইন্টারনেট ছাড়া</h2>
+        <p class="meta" style="padding-bottom:12px;">নথির ভেতরেই, পাদটীকায় নয়।</p>
+        <ul>
+          
+      <li>
+        <a href="tel:333">
+          <span class="lab">সরকারি তথ্য ও সেবা</span>
+          <span class="num">৩৩৩</span>
+        </a>
+      </li>
+      <li>
+        <a href="tel:999">
+          <span class="lab">জরুরি সেবা</span>
+          <span class="num">৯৯৯</span>
+        </a>
+      </li>
+      <li>
+        <a href="tel:102">
+          <span class="lab">ফায়ার সার্ভিস হটলাইন</span>
+          <span class="num">১০২</span>
+        </a>
+      </li>
+      <li>
+        <a href="tel:16107">
+          <span class="lab">বিআরটিএ সার্ভিস পোর্টাল (বিএসপি)</span>
+          <span class="num">১৬১০৭</span>
+        </a>
+      </li>
+      <li>
+        <a href="tel:103">
+          <span class="lab">সুপ্রীম কোর্ট হেল্পলাইন</span>
+          <span class="num">১০৩</span>
+        </a>
+      </li>
+      <li>
+        <a href="tel:109">
+          <span class="lab">নারী ও শিশু নির্যাতন প্রতিরোধ</span>
+          <span class="num">১০৯</span>
+        </a>
+      </li>
+        </ul>
+      </section>
+
+    </div>
+  </div>
+
+</main>
+
+<footer class="foot">
+  <div class="m">
+    <div class="foot-grid">
+      <div>
+        <h2>নিবন্ধন</h2>
+        <ul>
+          <li><a href="inner.html">সম্পূর্ণ সেবা তালিকা</a></li>
+          <li><a href="#stages-h">জীবনের ধাপ অনুযায়ী</a></li>
+          <li><a href="inner.html">শ্রেণি অনুযায়ী</a></li>
+          <li><a href="inner.html">দপ্তর অনুযায়ী</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>দপ্তর</h2>
+        <ul>
+          
+        <li><a href="inner.html">অর্থ বিভাগ, অর্থ মন্ত্রালয় <span class="ix-n">২৩</span></a></li>
+        <li><a href="inner.html">কৃষি মন্ত্রণালয় <span class="ix-n">২২</span></a></li>
+        <li><a href="inner.html">শিক্ষা মন্ত্রণালয় <span class="ix-n">১৭</span></a></li>
+        <li><a href="inner.html">বিজ্ঞান ও প্রযুক্তি মন্ত্রণালয় <span class="ix-n">১৫</span></a></li>
+        <li><a href="inner.html">শিল্প মন্ত্রণালয় <span class="ix-n">১১</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>সহায়তা</h2>
+        <ul>
+          <li><a href="tel:333">৩৩৩ — তথ্য ও সেবা</a></li>
+          <li><a href="tel:999">৯৯৯ — জরুরি সেবা</a></li>
+          <li><a href="tel:109">১০৯ — নারী ও শিশু</a></li>
+          <li><a href="https://uddokta.eksheba.gov.bd/login">কাছের ডিজিটাল সেন্টার</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>এই নথি</h2>
+        <ul>
+          <li><a href="styleguide.html">নকশা পদ্ধতি</a></li>
+          <li><a href="#acc-h">প্রবেশগম্যতা</a></li>
+          <li><a href="https://bangladesh.gov.bd/">বর্তমান বাতায়ন</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="foot-end">
+      <span>গণপ্রজাতন্ত্রী বাংলাদেশ সরকার</span>
+      <span>মাত্রা — ঝুলন্ত রেখার পদ্ধতি</span>
+      <span>হালনাগাদ ১৪.১২.২০২৬</span>
+    </p>
+  </div>
+</footer>
+
+<script>
+/* The only script on the page. There is no scroll-reveal, no counter
+   animation and no parallax in this design — a printed register does not
+   assemble itself while you read it. */
+document.querySelectorAll('.stage-row').forEach((row) => {
+  row.addEventListener('click', (e) => {
+    const b = e.target.closest('.stage');
+    if (!b) return;
+    row.querySelectorAll('.stage').forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+  });
+});
+</script>
+</body>
+</html>

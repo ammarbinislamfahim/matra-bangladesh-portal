@@ -56,3 +56,29 @@ leaves `.gov.bd` or drops HTTPS — a thing the live portal does not do.
 Moving plates are real CC-licensed footage of Bangladesh, cut and graded —
 see [ASSET-CREDITS.md](ASSET-CREDITS.md). The national emblem, flag and
 government seal are the official artwork, not redrawings.
+
+## Importing this into Figma
+
+`figma/home.html` and `figma/inner.html` are an **import-ready** copy of the
+two pages, for converters like html.to.design or Codia Web2Figma. They are the
+real design with three changes a converter needs and a citizen does not:
+
+- the `<video>` plates are removed, and their stills shown — an importer
+  cannot rasterise video, so a straight import of the live pages lands three
+  empty plates
+- the stills point at `*-graded.jpg`, copies with the duotone already burned
+  in, because the grade is a live CSS filter that a converter will not compute
+- the stills load eagerly — two of the three sit below the fold, and a
+  converter that does not scroll would capture them blank
+
+Import these four, not the PDF (its Bengali is embedded as Type 3 glyphs and
+would arrive as vector outlines rather than editable text):
+
+| Artboard | URL | Width |
+|---|---|---|
+| Homepage — Desktop | `figma/home.html` | 1440 |
+| Homepage — Mobile | `figma/home.html` | 390 |
+| Inner page — Desktop | `figma/inner.html` | 1440 |
+| Inner page — Mobile | `figma/inner.html` | 390 |
+
+Regenerate with `node scripts/figma-ready.mjs`.

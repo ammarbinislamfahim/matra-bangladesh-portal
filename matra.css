@@ -332,6 +332,29 @@ a.lk:hover { border-bottom-width: var(--r-skandha); }
    set of controls. The divider has to be LIGHTER than the band it crosses. */
 .state-acts > * + * { border-left: var(--r-nabhi) solid var(--green-3); }
 
+/* The strip cannot stay on one line forever. বাংলা · English · বড় লেখা ·
+   জরুরি ৯৯৯ need 367px of strip, and WCAG 1.4.10 Reflow is defined at
+   320px — which is also what a 1280px screen gives you at 400% zoom, the
+   magnification a low-vision citizen actually uses. Unwrapped, the band
+   overran the viewport by 47px and took the whole page into horizontal
+   scroll: the one failure mode this design exists to argue against.
+
+   A wrapped strip cannot be ruled by border-left. The first control on each
+   new line would carry a rule into the margin, reading as a stray tick
+   rather than a separator. So the rule moves to the right edge of every
+   control and is cleared on the last, which lands each line's final rule on
+   the strip's own edge where it reads as the strip closing. */
+@media (max-width: 400px) {
+  .state-acts { flex-wrap: wrap; }
+  .state-acts > * + * { border-left: 0; }
+  .state-acts > * { flex: 1 1 auto; border-right: var(--r-nabhi) solid var(--green-3); }
+  .state-acts > *:last-child { border-right: 0; }
+  /* 12px, not 16px: buys back 32px across the four so the strip only takes a
+     second line when the text genuinely cannot fit, not merely because of
+     padding. Still 52px tall, so every target stays well over 44px. */
+  .sact { padding: 0 12px; justify-content: center; }
+}
+
 .sact {
   display: inline-flex;
   align-items: center;
@@ -682,7 +705,15 @@ a.lk:hover { border-bottom-width: var(--r-skandha); }
 .reg thead th:nth-child(1) { width: 58px; }
 .reg thead th:nth-child(3) { width: 18%; }
 .reg thead th:nth-child(4) { width: 12%; }
-.reg thead th:nth-child(5) { width: clamp(190px, 22vw, 310px); }
+/* 26vw, not 22vw. The destination column is set nowrap on purpose — a host
+   is one token and reads as one — but the longest host in the register,
+   erp.dhakaeducationboard.gov.bd, measures 289px at 16px in the meta face.
+   At 22vw the column was 246px at 1120px wide and 286px at 1300px, so
+   between those two widths the longest hosts overran their own cell and
+   pushed the table past its container: exactly the band most laptops sit in,
+   and invisible at both artboard widths because 1440px clamps to 310px.
+   26vw clears 289px from 1112px up, and the clamp still caps at 310px. */
+.reg thead th:nth-child(5) { width: clamp(190px, 26vw, 310px); }
 
 .reg th, .reg td {
   text-align: left;
@@ -905,7 +936,17 @@ a.lk:hover { border-bottom-width: var(--r-skandha); }
   margin-top: 24px;
   border-top: var(--r-skandha) solid var(--paper-3);
 }
+/* Source order is <dt> then <dd>, because that is the only order a <dl>
+   permits and the only one that reads correctly aloud: a screen reader says
+   "errors on the current homepage: ৪৮", not "৪৮: errors…". The number still
+   has to sit ON TOP visually, so the column is reversed here rather than in
+   the markup. The W3C validator caught the original dd-before-dt as invalid;
+   it was also inverting the term/definition relationship for anyone
+   listening to the page. */
 .ledger > div {
+  display: flex;
+  flex-direction: column-reverse;
+  justify-content: flex-end;
   padding: 16px 20px 4px 0;
   border-left: var(--r-nabhi) solid var(--ink-3);
   padding-left: 20px;

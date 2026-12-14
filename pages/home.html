@@ -496,7 +496,11 @@
         <span>চিত্রগ্রহণ নিশান আহমেদ · সিসি বাই ৩.০ · দুই কালিতে মুদ্রিত</span>
       </p>
       <div class="plate-body">
-        <h2>সব সেবা অনলাইনে।<em>সবাই অনলাইনে নয়।</em></h2>
+        <!-- id="acc-h" is load-bearing twice over: the section above is
+             aria-labelledby this heading, and the footer's প্রবেশগম্যতা link
+             targets it. Without it the region had no accessible name and the
+             footer link went nowhere — found by pa11y, not axe. -->
+        <h2 id="acc-h">সব সেবা অনলাইনে।<em>সবাই অনলাইনে নয়।</em></h2>
         <p>
           যে নাগরিক পড়তে পারেন না, যাঁর ইন্টারনেট নেই, যিনি ছোট লেখা দেখেন না — তাঁর জন্যও পথ থাকতে হবে।
           তাই এই নকশায় কোনো লেখা ১৬ পিক্সেলের ছোট নয়, প্রতিটি বোতাম অন্তত ৪৪ পিক্সেল, কোনো তথ্য শুধু রঙ দিয়ে বোঝানো হয়নি,
@@ -504,16 +508,16 @@
         </p>
         <dl class="ledger">
           <div class="is-bad">
-            <dd>৪৮</dd>
             <dt>বর্তমান হোমপেজে প্রবেশগম্যতা ত্রুটি (axe-core)</dt>
+            <dd>৪৮</dd>
           </div>
           <div>
-            <dd>০</dd>
             <dt>একই পরীক্ষায় এই নকশায়</dt>
+            <dd>০</dd>
           </div>
           <div>
-            <dd>৩৩৩</dd>
             <dt>ইন্টারনেট ছাড়া ফোনে সরকারি তথ্য ও সেবা</dt>
+            <dd>৩৩৩</dd>
           </div>
         </dl>
       </div>
@@ -599,7 +603,7 @@
       </li>
       <li>
         <a href="tel:102">
-          <span class="lab">ফায়ার সার্ভিস হটলাইন</span>
+          <span class="lab">ফায়ার সার্ভিস হটলাইন</span>
           <span class="num">১০২</span>
         </a>
       </li>

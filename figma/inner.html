@@ -35,6 +35,18 @@
     unicode-range: U+0000-00FF, U+0131, U+2000-206F, U+2070-209F, U+20A0-20CF;
   }
   :root { --face: 'Noto Sans Bengali', system-ui, sans-serif; }
+
+  /* The skip link is parked off-screen with transform: translateY(-120%)
+     until a keyboard user focuses it. Importers read computed geometry but
+     not the transform, so it lands as a visible red slab above the masthead
+     on every artboard — confirmed on all four in the first Figma import.
+     It is a real control and stays in the live prototype; it just must not
+     be *drawn* in a static artboard, where it reads as a stray box. */
+  .skip { display: none !important; }
+
+  /* Same reasoning, belt and braces: a 1px clipped node is harmless if it
+     imports, but there is no reason to ship it into a design file. */
+  .sr-only { display: none !important; }
 </style>
 </head>
 <body>

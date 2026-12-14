@@ -113,6 +113,9 @@
   --green-pale: #C7E0D2;
 
   --red: #B3121F;
+  /* The focus slab's default ink, on paper grounds. Overridden per dark
+     surface below — see the :focus-visible rule. */
+  --focus: #B3121F;
   --amber: #8A5300;
   --amber-bg: #FFF3D6;
   --void: #10150F;
@@ -184,9 +187,23 @@ a.lk:hover { border-bottom-width: var(--r-skandha); }
 
 /* Focus is a slab, not a halo — there are no halos in this system. */
 :focus-visible {
-  outline: var(--r-matra) solid var(--red);
+  outline: var(--r-matra) solid var(--focus);
   outline-offset: 0;
 }
+
+/* WCAG 2.4.11 wants the focus indicator itself to clear 3:1 against what it
+   sits on, and a single red slab cannot: #B3121F is 1.05:1 on the bottle
+   green of the state band and 2.66:1 on the void of the plate and the foot.
+   On those three surfaces the ring was effectively invisible — a keyboard
+   user would have been navigating the masthead and the whole footer blind,
+   on the one page whose argument is that it is the accessible one.
+
+   The usual fix is a two-tone ring, which here would mean a box-shadow, and
+   this system forbids those globally. So the slab keeps its shape and
+   changes ink with its ground: --focus inherits, so every control inside a
+   dark region picks up paper without being enumerated one by one.
+   Paper on bottle green is 5.8:1; paper on void is 16:1. */
+.state, .plate, .foot { --focus: var(--paper); }
 
 .sr-only {
   position: absolute; width: 1px; height: 1px;

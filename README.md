@@ -81,4 +81,4 @@ would arrive as vector outlines rather than editable text):
 | Inner page — Desktop | `figma/inner.html` | 1440 |
 | Inner page — Mobile | `figma/inner.html` | 390 |
 
-Regenerate with `node scripts/figma-ready.mjs`.
+The script that generated these two pages is not part of this repository.

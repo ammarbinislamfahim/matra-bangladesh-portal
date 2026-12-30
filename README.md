@@ -6,6 +6,8 @@ Submission to the **a2i UI Design Challenge 2026**
 
 Target site, chosen under FAQ #7: **`bangladesh.gov.bd`**, the National Portal.
 
+> **This is a competition entry, not a government website.** The prototype is written as the finished portal would be, including its official banner.
+
 **Live prototype:** https://ammarbinislamfahim.github.io/matra-bangladesh-portal/
 
 | | |
@@ -13,6 +15,8 @@ Target site, chosen under FAQ #7: **`bangladesh.gov.bd`**, the National Portal.
 | [Homepage](pages/home.html) | জাতীয় সেবা নিবন্ধন — the National Register of Public Services |
 | [Inner page](pages/inner.html) | সম্পূর্ণ নিবন্ধন — the complete register, 274 services |
 | [Design system](pages/styleguide.html) | the rules, the type scale, the palette |
+
+![The Matra homepage on a computer and a phone](docs/images/home.webp)
 
 ## The direction
 

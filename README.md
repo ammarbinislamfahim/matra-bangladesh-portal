@@ -6,7 +6,7 @@ Submission to the **a2i UI Design Challenge 2026**
 
 Target site, chosen under FAQ #7: **`bangladesh.gov.bd`**, the National Portal.
 
-> **This is a competition entry, not a government website.** The prototype is written as the finished portal would be, including its official banner.
+> **This is a competition entry, not a government website.** Each portal page says so at the top.
 
 **Live prototype:** https://ammarbinislamfahim.github.io/matra-bangladesh-portal/
 
